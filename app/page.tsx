@@ -87,6 +87,7 @@ export default function Home() {
             alt="Heather Hensley Interiors"
             width={1400}
             height={1000}
+            sizes="(max-width: 600px) 60vw, 100vw"
             className="h-full object-[position:50%_10%] object-cover"
           />
         </div>
@@ -99,6 +100,7 @@ export default function Home() {
             alt="Heather Hensley Interiors"
             width={1600}
             height={1000}
+            sizes="100vw"
             className="h-full object-[position:50%_30%] object-cover"
           />
           <div className="bg-gradient-to-b from-black/25 to-black/0 absolute inset-0 w-full h-[300px]" />

@@ -5,7 +5,8 @@ export function DesktopFooter() {
     <div className="hidden min-[1000px]:block bg-black py-16">
       <div className="flex justify-between items-center px-[52px]">
         <Image
-          src="/logo/heather-hensley-interiors-logo.png"
+          src="/logo/heather-hensley-interiors-logo-small.webp"
+          unoptimized
           alt="Heather Hensley Interiors"
           width={194}
           height={113}

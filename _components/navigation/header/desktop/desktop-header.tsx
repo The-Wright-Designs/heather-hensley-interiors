@@ -14,9 +14,10 @@ export function DesktopHeader({ isScrolled, pathname }: HeaderProps) {
             <Image
               src={
                 pathname === "/"
-                  ? "/logo/heather-hensley-interiors-logo-white.png"
-                  : "/logo/heather-hensley-interiors-logo.png"
+                  ? "/logo/heather-hensley-interiors-logo-white-small.webp"
+                  : "/logo/heather-hensley-interiors-logo-small.webp"
               }
+              unoptimized
               alt="Heather Hensley Interiors Logo"
               width={200}
               height={100}
@@ -25,7 +26,8 @@ export function DesktopHeader({ isScrolled, pathname }: HeaderProps) {
             />
           ) : (
             <Image
-              src="/logo/heather-hensley-interiors-logo.png"
+              src="/logo/heather-hensley-interiors-logo-small.webp"
+              unoptimized
               alt="Heather Hensley Interiors Logo"
               width={200}
               height={100}

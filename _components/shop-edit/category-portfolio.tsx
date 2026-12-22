@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import classNames from "classnames";
 import { useEffect, useState } from "react";
+import ProductCardImage from "@/_components/shop-edit/product-card-image";
 import { ProductProps } from "@/_types/general-types";
 
 export default function CategoryPortfolio({ categoryData }: ProductProps) {
@@ -35,33 +35,13 @@ export default function CategoryPortfolio({ categoryData }: ProductProps) {
                 transitionDelay: isVisible ? `${index * 100}ms` : "0ms",
               }}
             >
-              <div className="aspect-square rounded-[6px] overflow-hidden relative">
-                <Image
-                  src={
-                    images.find((img) => img.mainImage)?.src || images[0].src
-                  }
-                  alt={name}
-                  width={800}
-                  height={800}
-                  className={classNames("h-full bg-white w-full object-cover", {
-                    "opacity-100 ease-in-out duration-400 delay-75 desktop:hover:opacity-0":
-                      images.find((img) => img.hoverImage),
-                    "transition-transform duration-500 desktop:hover:scale-[102%]":
-                      !images.find((img) => img.hoverImage),
-                  })}
-                  sizes="(max-width:800px) 400px, 100vw"
-                />
-                <Image
-                  src={
-                    images.find((img) => img.hoverImage)?.src || images[0].src
-                  }
-                  alt={name}
-                  width={800}
-                  height={800}
-                  className="absolute h-full inset-0 bg-white w-full object-cover -z-10"
-                  sizes="(max-width:800px) 400px, 100vw"
-                />
-              </div>
+              <ProductCardImage
+                name={name}
+                mainImage={
+                  images.find((img) => img.mainImage)?.src || images[0].src
+                }
+                hoverImage={images.find((img) => img.hoverImage)?.src}
+              />
               <div className="p-5 space-y-1">
                 <h3 className="text-paragraph font-thin">{name}</h3>
                 {prices && (
